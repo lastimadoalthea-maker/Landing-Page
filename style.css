@@ -303,12 +303,7 @@ body {
   transition: 0.25s;
 }
 
-.skill-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--accent-secondary);
-  box-shadow: 0 8px 25px var(--accent-glow);
-}
-
+.skill-card:hover,
 .skill-card.active-skill {
   border-color: var(--accent-secondary);
   background: #2c2047;
@@ -321,7 +316,7 @@ body {
   margin-bottom: 12px;
 }
 
-/* HIDDEN BY DEFAULT UNTIL CLICKED/TAPPED */
+/* HIDDEN BY DEFAULT UNTIL CURSOR HOVERS */
 .skill-badge {
   display: none;
   margin-top: 10px;
@@ -332,7 +327,8 @@ body {
   letter-spacing: 0.5px;
 }
 
-/* APPEARS WHEN THE SKILL CARD IS CLICKED */
+/* APPEARS WHEN CURSOR MOVES OVER THE SKILL CARD */
+.skill-card:hover .skill-badge,
 .skill-card.active-skill .skill-badge {
   display: inline-block;
   animation: popIn 0.25s ease;
