@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Althea Akeelah Lastimado | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#home">ALTHEA <span>LASTIMADO</span></a>
+
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="header-btn">Contact Me</a>
+    </header>
+
+    <section class="hero" id="home">
+        <!-- SINGLE BACKGROUND SLIDE THAT SWAPS IMAGES -->
+        <div class="hero-carousel">
+            <div class="slide active" style="background-image: url('image/images.jpg');"></div>
+        </div>
+
+        <!-- Dark tint overlay so your name stays easy to read -->
+        <div class="hero-overlay"></div>
+
+        <!-- Left & Right Arrows to move the background -->
+        <button class="carousel-btn prev" id="prevBtn" aria-label="Previous Background">❮</button>
+        <button class="carousel-btn next" id="nextBtn" aria-label="Next Background">❯</button>
+
+        <!-- YOUR NAME & CONTENT STAY COMPLETELY STILL -->
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hello, I'm<br>
+                <span>Althea Akeelah Lastimado</span>
+            </h1>
+
+            <h3>STUDENT · CREATIVE · FUTURE DEVELOPER</h3>
+
+            <p class="intro">
+                Exploring technology, creativity, and innovation.
+                I am passionate about learning new skills, creating
+                meaningful projects, and turning ideas into reality
+                through technology.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">
+                    Explore My Projects →
+                </a>
+            </div>
+        </div>
+
+        <!-- YOUR TUXEDO PROFILE PICTURE STAYS COMPLETELY STILL -->
+        <div class="hero-profile">
+            <img src="image/imagess.jpg" alt="Althea Akeelah Lastimado" class="profile-img">
+        </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skill-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML</h3>
+                <span class="skill-badge expert">Expert</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <span class="skill-badge expert">Expert</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <span class="skill-badge intermediate">Intermediate</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💡</div>
+                <h3>Creativity</h3>
+                <span class="skill-badge expert">Expert</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🧩</div>
+                <h3>Problem Solving</h3>
+                <span class="skill-badge intermediate">Intermediate</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A personal website that showcases my profile,
+                    skills, projects, and interests.
+                </p>
+
+                <a href="#home">View Project →</a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-icon">📚</div>
+                <h3>Student Project</h3>
+
+                <p>
+                    A school project designed to demonstrate
+                    creativity, learning, and practical skills.
+                </p>
+
+                <a href="#contact">View Project →</a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-icon">💡</div>
+                <h3>Future Project</h3>
+
+                <p>
+                    A space for future projects, ideas, and
+                    applications that I will develop.
+                </p>
+
+                <a href="#contact">Coming Soon →</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-layout">
+
+            <div class="contact-info">
+                <h3>Let's Connect!</h3>
+                <p>
+                    Have a project, suggestion, or message?
+                    Feel free to contact me. I would love
+                    to connect and learn from others.
+                </p>
+
+                <p>📧 Email: Lastimadoalthea@gmail.com</p>
+                <p>📍 Philippines</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" name="name"
+                       placeholder="Your Name" required>
+
+                <input type="email" name="email"
+                       placeholder="Your Email" required>
+
+                <textarea name="message"
+                          placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message →</button>
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 <span>Althea Akeelah Lastimado</span> |
+        Personal Portfolio. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
